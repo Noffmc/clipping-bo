@@ -1,0 +1,35 @@
+{
+  "name": "bot-clipping",
+  "version": "1.0.0",
+  "description": "Discord bot for content creator campaigns",
+  "main": "index.js",
+  "scripts": {
+    "start": "node start.js",
+    "dev": "nodemon index.js",
+    "deploy": "node deploy-commands.js",
+    "build": "npm install",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "discord",
+    "bot",
+    "content-creator",
+    "campaigns",
+    "instagram",
+    "tiktok",
+    "youtube"
+  ],
+  "author": "Clipping Bot Team",
+  "license": "MIT",
+  "dependencies": {
+    "axios": "^1.12.2",
+    "bcryptjs": "^3.0.2",
+    "discord.js": "^14.23.2",
+    "dotenv": "^17.2.3",
+    "jsonwebtoken": "^9.0.2",
+    "mongoose": "^8.19.2"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.10"
+  }
+}
